@@ -3,7 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Wet Highway Racer</title>
+<title>Wet Highway Racer</title> 
+ <link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#0c1424">
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js'));
+  }
+</script>
 <meta name="claude:search" content="A 3D car racing game on a rainy night highway through a dense city with bridges, gantries and oncoming traffic. Drive a yellow and black sports car, overtake traffic, use nitro and score near misses. Plays with keyboard or touch.">
 <style>
 :root{color-scheme:dark;--y:#ffc814;--t:#fff;--bg:#0c1424}
